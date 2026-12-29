@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rushabh Jain | Book a Live Performance</title>
+<meta name="description" content="Book Rushabh Jain, singer and live performer, for weddings, corporate events, college festivals, private parties and concerts.">
+<!-- Concept version: remove this line when the site goes live officially -->
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0a0908">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Rushabh Jain | Homepage concept">
+<meta property="og:description" content="A concept booking website, designed by Mrunali.">
+<meta property="og:image" content="https://i.ytimg.com/vi/JUolaJJ-nVU/maxresdefault.jpg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%230a0908'/><text x='16' y='23' font-family='Arial Narrow,Arial' font-weight='700' font-size='18' text-anchor='middle' fill='%23dcae55'>RJ</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Antonio:wght@500;700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --black:#0a0908; --raise:#151310; --line:#332d22;
+  --gold:#dcae55; --gold-hi:#f3d28c; --white:#faf7f0; --soft:#b9b1a2;
+  --display:"Antonio","Arial Narrow",Impact,sans-serif;
+  --body:"Figtree",system-ui,sans-serif;
+  --pad:clamp(20px,5vw,80px); --gap:clamp(84px,11vw,160px);
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px;background:var(--black);color-scheme:dark}
+body{font:400 1.0625rem/1.65 var(--body);color:var(--white);background:var(--black);overflow-x:hidden}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--gold-hi);outline-offset:4px}
+.wrap{max-width:1320px;margin:auto;padding-inline:var(--pad)}
+section{padding-block:var(--gap) 0}
+h1,h2,h3{font-family:var(--display);font-weight:700;text-transform:uppercase;line-height:1.08;text-wrap:balance}
+h2{font-size:clamp(2.5rem,5.6vw,4.75rem);letter-spacing:-.01em}
+.lead{color:var(--soft);max-width:54ch;margin-top:18px}
+.skip{position:fixed;left:16px;top:-80px;background:var(--gold);color:#17110a;padding:10px 18px;z-index:99}
+.skip:focus{top:16px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 30px;border:1px solid transparent;border-radius:3px;
+  font-weight:700;font-size:.95rem;letter-spacing:.03em;text-decoration:none;cursor:pointer;white-space:nowrap;transition:background .25s,color .25s,border-color .25s,transform .25s var(--ease)}
+.btn:hover{transform:translateY(-2px)} .btn:active{transform:none}
+.gold{background:var(--gold);color:#17110a} .gold:hover{background:var(--gold-hi)}
+.ghost{border-color:rgba(250,247,240,.45);background:rgba(10,9,8,.3)} .ghost:hover{border-color:var(--gold);color:var(--gold-hi)}
+
+/* Header */
+header{position:fixed;inset:0 0 auto;z-index:20;transition:background .3s,box-shadow .3s}
+header.on,header.open{background:rgba(10,9,8,.95);box-shadow:0 1px 0 var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:28px;height:76px}
+.logo{font:700 1.4rem/1 var(--display);text-transform:uppercase;text-decoration:none;letter-spacing:.03em;white-space:nowrap}
+.logo span{color:var(--gold)}
+nav{display:flex;align-items:center;gap:32px}
+nav a:not(.btn){text-decoration:none;font-weight:500;font-size:.97rem;padding:8px 0;transition:color .2s}
+nav a:not(.btn):hover{color:var(--gold-hi)}
+nav .btn{min-height:44px;padding:0 22px}
+.menu{display:none;background:none;border:0;min-height:44px;padding:0 4px;font-weight:600;cursor:pointer}
+
+/* Hero */
+.hero{position:relative;min-height:100svh;padding:120px 0 clamp(48px,8vh,96px);display:flex;align-items:flex-end;overflow:hidden;isolation:isolate}
+.hero-img{position:absolute;inset:0;z-index:-3;animation:push 16s var(--ease) both}
+.hero-img img{object-position:62% 28%;filter:contrast(1.08) sepia(.28) saturate(1.1)}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,var(--black) 13%,rgba(10,9,8,.6) 42%,rgba(10,9,8,.05) 68%),linear-gradient(0deg,var(--black),transparent 42%),linear-gradient(180deg,rgba(10,9,8,.75),transparent 22%)}
+.beam{position:absolute;z-index:-2;top:-20%;width:26vw;height:150%;transform-origin:50% 0;filter:blur(26px);mix-blend-mode:screen;animation:sweep 11s ease-in-out infinite alternate}
+.beam::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(243,210,140,.5),transparent 70%);clip-path:polygon(46% 0,54% 0,88% 100%,12% 100%)}
+.b1{left:42%}.b2{left:70%;animation-duration:14s;animation-delay:-6s}
+h1{font-size:clamp(3.1rem,7.7vw,7.4rem);max-width:6.4em;letter-spacing:-.015em}
+h1 em{font-style:normal;color:var(--gold)}
+.hero p{font-size:clamp(1.1rem,1.6vw,1.35rem);max-width:34ch;margin:24px 0 34px;color:#e9e3d6}
+.cta{display:flex;flex-wrap:wrap;gap:14px}
+.hero .wrap{width:100%}
+.hero .wrap>*{animation:rise .9s var(--ease) both}
+.hero .wrap>p{animation-delay:.14s}.hero .cta{animation-delay:.26s}
+@keyframes push{from{transform:scale(1.1)}to{transform:none}}
+@keyframes sweep{from{transform:rotate(-20deg)}to{transform:rotate(18deg)}}
+@keyframes rise{from{opacity:0;transform:translateY(34px)}to{opacity:1;transform:none}}
+
+/* About */
+.about{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(36px,7vw,110px);align-items:center}
+.portrait{aspect-ratio:4/5;overflow:hidden;border-radius:3px}
+.portrait img{object-position:46% 50%}
+.about p{color:var(--soft);margin-top:20px;max-width:58ch}
+.about .styles{font:500 clamp(1.3rem,2.2vw,1.85rem)/1.35 var(--display);color:var(--gold);text-transform:uppercase}
+dl{margin-top:34px;border-top:1px solid var(--line)}
+dl div{display:grid;grid-template-columns:11.5rem 1fr;gap:20px;padding:17px 0;border-bottom:1px solid var(--line)}
+dt{font-weight:600} dd{color:var(--soft);margin:0}
+
+/* Videos */
+.videos{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:46px}
+.video{position:relative;aspect-ratio:16/9;padding:0;border:0;border-radius:3px;overflow:hidden;background:var(--raise);cursor:pointer;text-align:left}
+.video:first-child{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
+.video img{position:absolute;inset:0;transition:transform .9s var(--ease)}
+.video:hover img{transform:scale(1.05)}
+.video::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(10,9,8,.93),rgba(10,9,8,.05) 62%)}
+.cap{position:absolute;z-index:1;inset:auto 18px 16px;display:flex;align-items:center;gap:14px}
+.cap b{display:block;font-weight:600;line-height:1.3}
+.cap small{color:#d2cabb;font-size:.875rem}
+.play{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--gold);transition:background .25s,transform .25s var(--ease)}
+.play svg{width:16px;fill:#17110a;margin-left:3px}
+.video:hover .play{background:var(--gold-hi);transform:scale(1.1)}
+.video:first-child .cap{inset:auto 28px 26px} .video:first-child .play{width:64px;height:64px}
+.video:first-child b{font:700 clamp(1.4rem,2.4vw,2.1rem)/1.2 var(--display);text-transform:uppercase}
+
+/* Shows */
+.shows{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:46px}
+.show{background:var(--raise);border:1px solid var(--line);border-radius:3px;padding:26px;display:flex;flex-direction:column;transition:border-color .3s,transform .4s var(--ease)}
+.show:hover{border-color:var(--gold);transform:translateY(-4px)}
+.when{display:flex;align-items:flex-end;gap:12px;font-family:var(--display);text-transform:uppercase}
+.when strong{font-size:4.4rem;line-height:1;color:var(--gold)} .when span{line-height:1.3;padding-bottom:6px}
+.tag{margin-left:auto;align-self:flex-start;font:600 .82rem/1 var(--body);text-transform:none;padding:7px 10px!important;border:1px dashed var(--gold);color:var(--gold-hi);border-radius:3px}
+.show h3{font-size:1.45rem;line-height:1.25;margin:24px 0 8px}
+.show p{color:var(--soft);margin-bottom:26px} .show .btn{margin-top:auto}
+.empty{grid-column:1/-1;color:var(--soft);border-block:1px solid var(--line);padding:34px 0}
+
+/* Booking */
+#book{margin-top:var(--gap);padding-block:clamp(72px,9vw,128px);background:var(--raise);border-block:1px solid var(--line)}
+fieldset{border:0;padding:0;min-width:0}
+legend{font-weight:600;padding:0;margin-bottom:14px}
+.types{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.type{position:relative;aspect-ratio:3/4;border-radius:3px;overflow:hidden;cursor:pointer;display:block}
+.type input{position:absolute;opacity:0;inset:0;width:100%;height:100%;cursor:pointer;z-index:2}
+.type img{filter:grayscale(.75) brightness(.7);transition:filter .4s,transform .8s var(--ease)}
+.type:hover img,.type:has(:checked) img{filter:none;transform:scale(1.05)}
+.type::after{content:"";position:absolute;inset:0;border:1px solid transparent;border-radius:3px;background:linear-gradient(0deg,rgba(10,9,8,.92),transparent 65%);transition:border-color .25s}
+.type:has(:checked)::after{border:3px solid var(--gold)}
+.type:has(:focus-visible){outline:2px solid var(--gold-hi);outline-offset:4px}
+.type span{position:absolute;z-index:1;inset:auto 16px 16px;font:700 clamp(1.15rem,1.7vw,1.5rem)/1.2 var(--display);text-transform:uppercase}
+.type:has(:checked) span{color:var(--gold-hi)}
+form{margin-top:44px}
+.details{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(32px,5vw,80px);margin-top:40px;align-items:start}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.fields label{font-weight:600;font-size:.97rem} .fields label:first-child{grid-column:1/-1}
+.fields input{display:block;width:100%;min-height:54px;margin-top:8px;padding:0 16px;background:var(--black);border:1px solid #6b6048;border-radius:3px;font-weight:400}
+.fields input::placeholder{color:#948b7b}
+.fields .btn{grid-column:1/-1;min-height:62px;font-size:1.05rem}
+.fields small{grid-column:1/-1;color:var(--soft);font-size:.9rem}
+.preview p:first-child{font-weight:600;margin-bottom:12px}
+.bubble{position:relative;background:#0b4f3f;color:#f2fbf6;border-radius:12px 0 12px 12px;padding:18px 20px;white-space:pre-line;line-height:1.55;overflow-wrap:anywhere}
+
+/* Social + footer */
+.social{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,6vw,90px);align-items:end}
+.links a{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:24px 0;border-bottom:1px solid var(--line);text-decoration:none;transition:color .25s,padding .35s var(--ease)}
+.links a:first-child{border-top:1px solid var(--line)}
+.links b{font:700 clamp(1.5rem,2.6vw,2.2rem)/1.2 var(--display);text-transform:uppercase} .links span{color:var(--soft)}
+.links a:hover{color:var(--gold);padding-left:12px}
+footer{margin-top:var(--gap);border-top:1px solid var(--line);padding:64px 0 40px}
+.foot{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px}
+.foot h2{font-size:clamp(1.9rem,3.4vw,2.9rem);margin-bottom:24px;max-width:13em}
+.foot h3{font:600 1rem/1.4 var(--body);text-transform:none;margin-bottom:10px}
+.foot li{list-style:none;color:var(--soft)} .foot ul{padding:0}
+.foot li a{display:inline-block;padding:4px 0;text-decoration:none} .foot li a:hover{color:var(--gold-hi)}
+.legal{margin-top:52px;padding-top:22px;border-top:1px solid var(--line);color:var(--soft);font-size:.9rem;display:flex;flex-wrap:wrap;gap:6px 28px;justify-content:space-between}
+
+/* Video dialog */
+dialog{margin:auto;width:min(1060px,94vw);max-width:none;border:0;padding:0;background:none;color:var(--white)}
+dialog::backdrop{background:rgba(5,4,3,.92)}
+.frame{aspect-ratio:16/9;background:#000} .frame iframe{width:100%;height:100%;border:0;display:block}
+.dbar{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:12px}
+.dbar .btn{min-height:46px;padding:0 20px}
+
+.stick{display:none}
+.js .rv{opacity:0;transform:translateY(30px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.js .rv.in{opacity:1;transform:none}
+
+@media(max-width:960px){
+  .menu{display:block}
+  nav{position:absolute;inset:76px 0 auto;flex-direction:column;align-items:stretch;gap:0;padding:8px var(--pad) 28px;background:rgba(10,9,8,.98);border-bottom:1px solid var(--line);display:none}
+  .open nav{display:flex}
+  nav a:not(.btn){padding:15px 0;font-size:1.15rem;border-bottom:1px solid var(--line)} nav .btn{margin-top:20px;min-height:54px}
+  .shows{grid-template-columns:1fr 1fr}
+  .videos{grid-template-columns:1fr 1fr}
+  .video:first-child{grid-row:auto;aspect-ratio:16/9}
+  .details{grid-template-columns:1fr}
+}
+@media(max-width:700px){
+  .hero{padding-bottom:32px} .hero .wrap{margin-bottom:0}
+  .hero-img{bottom:36%}
+  .hero-img img{object-position:69% 30%}
+  .hero::before{background:linear-gradient(0deg,var(--black) 37%,rgba(10,9,8,.55) 52%,transparent 68%),linear-gradient(180deg,rgba(10,9,8,.75),transparent 20%)}
+  .beam{width:60vw}
+  .hero .cta .btn{flex:1 1 100%}
+  .about,.social,.shows,.foot{grid-template-columns:1fr}
+  .videos{grid-template-columns:1fr} .video:first-child{grid-column:auto}
+  .video:first-child .cap{inset:auto 18px 16px} .video:first-child .play{width:44px;height:44px}
+  dl div{grid-template-columns:1fr;gap:2px}
+  .types{grid-template-columns:1fr 1fr} .type{aspect-ratio:4/3} .type:last-child{grid-column:1/-1;aspect-ratio:8/3}
+  .fields{grid-template-columns:1fr}
+  footer{padding-bottom:110px}
+  .stick{position:fixed;inset:auto 0 0;z-index:15;display:block;padding:12px var(--pad) calc(12px + env(safe-area-inset-bottom));background:rgba(10,9,8,.95);border-top:1px solid var(--line);transform:translateY(110%);visibility:hidden;transition:transform .35s var(--ease),visibility .35s}
+  .stick.on{transform:none;visibility:visible} .stick .btn{width:100%}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .js .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header id="top">
+  <div class="wrap bar">
+    <a class="logo" href="#main">Rushabh <span>Jain</span></a>
+    <button class="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#performances">Performances</a>
+      <a href="#shows">Shows</a>
+      <a href="#social">Follow</a>
+      <a class="btn gold" href="#book">Book Rushabh</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="hero">
+    <div class="hero-img"><img src="https://i.ytimg.com/vi/JUolaJJ-nVU/maxresdefault.jpg" alt="Rushabh Jain singing on stage in front of a crowd" fetchpriority="high"></div>
+    <i class="beam b1"></i><i class="beam b2"></i>
+    <div class="wrap">
+      <h1>Book <em>Rushabh</em> for your next big event</h1>
+      <p>Unforgettable performances. Unmatched energy. Memories that last forever.</p>
+      <div class="cta">
+        <a class="btn gold" href="#book">BOOK RUSHABH</a>
+        <a class="btn ghost" href="#performances">WATCH PERFORMANCES</a>
+      </div>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="wrap about">
+      <div class="portrait rv"><img loading="lazy" src="https://i.ytimg.com/vi/V0t9kklFMAo/maxresdefault.jpg" alt="Rushabh Jain in an embellished red jacket and sunglasses"></div>
+      <div class="rv">
+        <h2>He chose the stage over a CA career</h2>
+        <p>Rushabh Jain is a singer-songwriter, live performer and music producer. He left the path to chartered accountancy for music, and has been writing originals and performing live ever since.</p>
+        <p class="styles">Bolly, Sufi, Pop and Unplugged</p>
+        <dl>
+          <div><dt>Stage presence</dt><dd>A full show, with lights, live sound and a frontman who owns the room.</dd></div>
+          <div><dt>Audience connection</dt><dd>Songs people already love, sung with the crowd and not just to it.</dd></div>
+          <div><dt>Live experience</dt><dd>His own headline show, the Rushabh Jain Live Experience, plus original music.</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section id="performances">
+    <div class="wrap">
+      <div class="rv">
+        <h2>See him live</h2>
+        <p class="lead">Press play and hear what your guests will hear.</p>
+      </div>
+      <div class="videos rv" id="videos"></div>
+    </div>
+  </section>
+
+  <section id="shows">
+    <div class="wrap">
+      <div class="rv">
+        <h2>Upcoming shows</h2>
+        <p class="lead">Catch the Rushabh Jain Live Experience in your city.</p>
+      </div>
+      <div class="shows rv" id="showList"></div>
+    </div>
+  </section>
+
+  <section id="book">
+    <div class="wrap">
+      <div class="rv">
+        <h2>Book Rushabh</h2>
+        <p class="lead">Pick your event, add what you know so far, and send it on WhatsApp.</p>
+      </div>
+      <form id="form">
+        <fieldset>
+          <legend>What are you planning?</legend>
+          <div class="types" id="types"></div>
+        </fieldset>
+        <div class="details">
+          <div class="fields">
+            <label>Your name<input name="name" autocomplete="name" placeholder="Full name"></label>
+            <label>Event date<input name="date" type="date"></label>
+            <label>City<input name="city" autocomplete="address-level2" placeholder="Where is the event?"></label>
+            <button class="btn gold" type="submit">Book Now on WhatsApp</button>
+            <small>All details are optional. You can edit the message before sending.</small>
+          </div>
+          <div class="preview">
+            <p>Your message</p>
+            <div class="bubble" id="bubble"></div>
+          </div>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <section id="social">
+    <div class="wrap social">
+      <div class="rv">
+        <h2>Follow the music</h2>
+        <p class="lead">New reels, live clips and show announcements land here first.</p>
+      </div>
+      <div class="links rv">
+        <a data-link="instagram" target="_blank" rel="noopener"><b>Instagram</b><span>@therushabhjain</span></a>
+        <a data-link="youtube" target="_blank" rel="noopener"><b>YouTube</b><span>@rushabhjainofficial</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <h2>Have a date in mind? Check if he's free.</h2>
+        <a class="btn gold" data-wa target="_blank" rel="noopener">Send a booking enquiry</a>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <ul><li id="phone"></li><li id="email"></li><li id="base"></li></ul>
+      </div>
+      <div>
+        <h3>Follow</h3>
+        <ul>
+          <li><a data-link="instagram" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a data-link="youtube" target="_blank" rel="noopener">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal"><span>&copy; <span id="year"></span> Rushabh Jain</span><span>Concept homepage designed by Mrunali. Not the official website yet.</span></div>
+  </div>
+</footer>
+
+<div class="stick"><a class="btn gold" href="#book">Book Rushabh</a></div>
+
+<dialog id="player" aria-label="Video player">
+  <div class="frame"></div>
+  <div class="dbar"><a class="btn ghost" id="yt" target="_blank" rel="noopener">Open on YouTube</a><button class="btn gold" id="close">Close</button></div>
+</dialog>
+
+<script>
+/* ============ EDIT EVERYTHING HERE ============ */
+const CONFIG = {
+  // Country code + number, digits only, e.g. "919876543210".
+  // While empty, WhatsApp opens with the message ready and asks who to send it to.
+  whatsapp: "",
+  phone: "+91 00000 00000 (placeholder)",
+  email: "bookings@example.com (placeholder)",
+  base: "City, India (placeholder)",
+  instagram: "https://www.instagram.com/therushabhjain/",
+  youtube: "https://www.youtube.com/@rushabhjainofficial",
+  // YouTube video ID, title, short label. The first one is shown large.
+  videos: [
+    ["6Du9Mw_12zM", "Zamana Lage x Shayad", "Live Experience"],
+    ["jJ8sJt7N0ps", "Saari Duniya Jala Denge", "Live on stage"],
+    ["JUolaJJ-nVU", "Mere Bina", "Crowd moment"],
+    ["llo3ZIdtb74", "Abhi Abhi", "KK tribute, live"],
+    ["ce3bkggfEy0", "The Show Must Go On", "Behind the show"],
+    ["kIL1ejIxYgI", "Tere Jeya Hor Disa", "Live on stage"]
+  ],
+  // Past dates disappear automatically. Set sample:false and add a ticket link for real shows.
+  shows: [
+    { date: "2027-02-13", name: "Rushabh Jain Live Experience", city: "City name", venue: "Venue name", tickets: "", sample: true },
+    { date: "2027-03-06", name: "Sufi and Unplugged Night",     city: "City name", venue: "Venue name", tickets: "", sample: true },
+    { date: "2027-04-17", name: "College Festival Night",       city: "City name", venue: "Venue name", tickets: "", sample: true }
+  ]
+};
+/* ============================================== */
+
+const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+document.documentElement.classList.add("js");
+const wa = text => `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(text)}`;
+const el = (tag, props = {}, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids); return n; };
+
+$$("[data-link]").forEach(a => a.href = CONFIG[a.dataset.link]);
+$("[data-wa]").href = wa("Hi Rushabh! I'd like to check your availability for an event.");
+["phone", "email", "base"].forEach(k => $("#" + k).textContent = CONFIG[k]);
+$("#year").textContent = new Date().getFullYear();
+
+/* Videos */
+const player = $("#player");
+CONFIG.videos.forEach(([id, title, label]) => {
+  const play = el("span", { className: "play", innerHTML: '<svg viewBox="0 0 16 18" aria-hidden="true"><path d="M0 0l16 9L0 18z"/></svg>' });
+  const b = el("button", { className: "video", type: "button" },
+    el("img", { loading: "lazy", alt: "", src: `https://i.ytimg.com/vi/${id}/maxresdefault.jpg` }),
+    el("span", { className: "cap" }, play, el("span", {}, el("b", { textContent: title }), el("small", { textContent: label }))));
+  b.setAttribute("aria-label", `Play video: ${title}, ${label}`);
+  b.onclick = () => {
+    const url = `https://www.youtube.com/watch?v=${id}`;
+    // YouTube blocks embeds on pages opened straight from disk, so open the video itself there.
+    if (location.protocol === "file:") return void window.open(url, "_blank", "noopener");
+    $(".frame").replaceChildren(el("iframe", { title, allow: "autoplay; encrypted-media; picture-in-picture; fullscreen", referrerPolicy: "strict-origin-when-cross-origin", src: `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0` }));
+    $("#yt").href = url;
+    player.showModal();
+  };
+  $("#videos").append(b);
+});
+$("#close").onclick = () => player.close();
+player.onclick = e => e.target === player && player.close();
+player.onclose = () => $(".frame").replaceChildren();
+
+/* Shows */
+const now = new Date(), today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+const live = CONFIG.shows.map(s => ({ ...s, d: new Date(s.date + "T00:00") })).filter(s => s.d >= today).sort((a, b) => a.d - b.d);
+const f = (d, o) => d.toLocaleDateString("en-IN", o);
+live.forEach(s => {
+  const when = el("div", { className: "when" }, el("strong", { textContent: f(s.d, { day: "2-digit" }) }),
+    el("span", {}, f(s.d, { month: "long" }), el("br"), String(s.d.getFullYear())));
+  if (s.sample) when.append(el("span", { className: "tag", textContent: "Sample event" }));
+  $("#showList").append(el("article", { className: "show" }, when, el("h3", { textContent: s.name }), el("p", { textContent: `${s.venue}, ${s.city}` }),
+    el("a", { className: "btn ghost", target: "_blank", rel: "noopener", textContent: "Book tickets",
+      href: s.tickets || wa(`Hi! I'd like ticket details for ${s.name} on ${f(s.d, { day: "numeric", month: "long", year: "numeric" })}.`) })));
+});
+if (!live.length) $("#showList").append(el("p", { className: "empty", textContent: "New dates are being planned. Follow on Instagram to hear first." }));
+
+/* Booking */
+const pic = id => `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=640&q=75`;
+[["Weddings", "wedding", "1519741497674-611481863552"], ["Corporate Events", "corporate event", "1540575467063-178a50c2df87"],
+ ["College Festivals", "college festival", "1501386761578-eac5c94b800a"], ["Private Parties", "private party", "1511795409834-ef04bbd61622"],
+ ["Live Concerts", "live concert", "1524368535928-5b5e00ddc76b"]].forEach(([name, value, id], i) =>
+  $("#types").append(el("label", { className: "type" }, el("input", { type: "radio", name: "type", value, checked: !i }),
+    el("img", { loading: "lazy", alt: "", src: pic(id) }), el("span", { textContent: name }))));
+const form = $("#form"), iso = d => [d.getFullYear(), d.getMonth() + 1, d.getDate()].map(n => String(n).padStart(2, "0")).join("-");
+form.date.min = iso(today);
+const message = () => {
+  const v = Object.fromEntries(new FormData(form)), lines = [`Hi Rushabh! I'd like to book you for a ${v.type}.`, ""];
+  if (v.name.trim()) lines.push(`Name: ${v.name.trim()}`);
+  lines.push(`Date: ${v.date ? f(new Date(v.date + "T00:00"), { day: "numeric", month: "long", year: "numeric" }) : "to be decided"}`);
+  lines.push(`City: ${v.city.trim() || "to be decided"}`, "", "Please share your availability and pricing.");
+  return lines.join("\n");
+};
+const draw = () => $("#bubble").textContent = message();
+form.addEventListener("input", draw); draw();
+form.addEventListener("submit", e => { e.preventDefault(); window.open(wa(message()), "_blank", "noopener"); });
+
+/* Header, mobile menu, sticky button, reveals */
+const head = $("#top"), menu = $(".menu"), stick = $(".stick");
+const toggle = o => { head.classList.toggle("open", o); menu.setAttribute("aria-expanded", o); menu.textContent = o ? "Close" : "Menu"; };
+menu.onclick = () => toggle(!head.classList.contains("open"));
+$$("nav a").forEach(a => a.addEventListener("click", () => toggle(false)));
+addEventListener("keydown", e => e.key === "Escape" && toggle(false));
+const onScroll = () => {
+  head.classList.toggle("on", scrollY > 30);
+  const r = $("#book").getBoundingClientRect();
+  stick.classList.toggle("on", scrollY > innerHeight * .8 && !(r.top < innerHeight * .8 && r.bottom > 80));
+};
+addEventListener("scroll", onScroll, { passive: true }); onScroll();
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { rootMargin: "0px 0px -8% 0px" });
+$$(".rv").forEach(n => io.observe(n));
+</script>
+</body>
+</html>
